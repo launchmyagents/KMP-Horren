@@ -406,19 +406,19 @@ export const ADVIES: AdviesArtikel[] = [
         ],
       },
       {
-        kop: "Waarom een voorzethor hier niet past",
+        kop: "In het kozijn of op het kozijn",
         alineas: [
-          "Een voorzethor wordt aan de kamerzijde op het kozijn gemonteerd. Bij een raam dat van u af naar buiten opengaat, komt het raamblad niet langs de hor. Daar speelt alleen het uitzetijzer nog een rol, waar wij een apart stuk over hebben.",
-          "Bij een draai-kiepraam ligt het anders. Het raamblad passeert bij het opendraaien het hele kozijnvlak, dus het komt tegen de hor aan. Omdat een voorzethor op het kozijn vastzit, kunt u hem er ook niet even tussenuit halen.",
-          "Buiten aan het kozijn kan ook niet. Daar kunt u er zelf niet bij, niet om hem af te nemen en niet om hem weg te halen. Op een verdieping is dat helemaal geen optie.",
+          "Er zijn twee plekken waar een hor kan zitten: binnen in de raamopening of ervoor. Een inzethor valt in de opening. Een voorzethor wordt aan de kamerzijde op het kozijn gemonteerd.",
+          "Bij een draai-kiepraam is een inzethor de eerste keuze. Die zit vlak in het kozijn en laat het raam gewoon zijn werk doen. Blijft er in de opening te weinig diepte over voor een inzethor, dan komt de voorzet plissé hor in beeld. Daarvoor heeft u de buitenmaat nodig: de maat over het kozijn heen, niet de dagmaat.",
+          "Buiten aan het kozijn is geen optie. Daar kunt u er zelf niet bij, niet om hem schoon te maken en niet om hem weg te halen. Op een verdieping helemaal niet.",
         ],
       },
       {
-        kop: "De hor die hier wel in past",
+        kop: "De hor die hier in past",
         alineas: [
           "Een inzethor valt binnen in de raamopening en klemt zichzelf vast tussen de twee zijkanten van het kozijn. Die zijkanten heten samen de dagkant: het stuk kozijn dat u ziet als u van opzij in de opening kijkt.",
           "Onze Luxe Inzethor klemt vast zonder boren of schroeven en is eenvoudig uitneembaar. Dat laatste is bij dit raamtype geen bijzaak. U haalt hem eruit als u het raam helemaal opendraait of als de ruit gezeemd moet worden. Daarna zet u hem net zo snel weer terug. Wij maken hem van 300 tot 1500 millimeter breed, bij een hoogte van 300 tot 2000 millimeter.",
-          "Is uw raam breder of hoger dan dat, dan komt u uit bij de Inzet Plissé Hor. Die zit op dezelfde plek in het kozijn en heeft een geplisseerd doek. Wij maken deze hor van 300 tot 1800 millimeter breed, bij een hoogte van 300 tot 2400 millimeter.",
+          "Is uw raam breder of hoger dan dat, dan komt u uit bij de Inzet Plissé Hor. Die zit op dezelfde plek in het kozijn, klemt net zo vast zonder boren of schroeven en is net zo eenvoudig uitneembaar, maar heeft een geplisseerd doek dat u opzij schuift. Wij maken deze hor van 300 tot 1800 millimeter breed, bij een hoogte van 300 tot 2400 millimeter.",
           "Bij dit model schuift u het doek opzij. Daarmee komt u bij het raamboompje en kunt u het raam kiepen, opnieuw als de diepte dat toelaat. Helemaal opendraaien gaat er niet mee, want de rails boven en onder blijven in de opening staan en daar zwaait het raamblad doorheen. Zet u dit raam regelmatig helemaal open, houd er dan rekening mee dat dit model daar niet op gemaakt is.",
           "Blijft er in de dagkant te weinig diepte over voor een inzethor, stuur ons dan een foto van het geopende raam met uw maten erbij. Wat er in zo'n kozijn nog kan, verschilt per situatie. Daar zeggen wij liever iets over nadat wij het gezien hebben.",
         ],
@@ -635,7 +635,7 @@ export const ADVIES: AdviesArtikel[] = [
         kop: "Plaatsen en laten opmeten",
         alineas: [
           "Een dubbele hordeur plaatsen duurt langer dan een enkele, omdat de twee helften in het midden precies op elkaar moeten uitkomen. Een kozijn dat uit het lood staat, laat daar een kier open. In het stuk over een hordeur plaatsen staat hoe u het kozijn uitlijnt.",
-          "Woont u in Zuid-Holland of vlak daarbuiten, dan kunt u de inmeetservice aanvragen. Wij komen dan langs en meten zelf op, dus de maatvoering ligt bij ons.",
+          "Meet u liever niet zelf, dan kunt u onze inmeetservice aanvragen. Wij komen dan langs en meten zelf op, dus de maatvoering ligt bij ons.",
           "Woont u verder weg, dan meet u zelf op. Stuur uw maten met een foto van de geopende deuren naar ons toe, dan controleren wij ze voordat de hordeur in productie gaat.",
         ],
       },
