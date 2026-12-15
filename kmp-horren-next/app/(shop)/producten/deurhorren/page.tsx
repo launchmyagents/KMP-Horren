@@ -364,6 +364,13 @@ export default async function DeurhorrenPage() {
           </h2>
           <div className="flex flex-col gap-3">
             <Link
+              href="/advies/hordeur-dubbele-deuren"
+              className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
+            >
+              Een hordeur voor dubbele openslaande deuren
+              <ChevronRight size={16} />
+            </Link>
+            <Link
               href="/advies/hordeur-plaatsen"
               className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
             >

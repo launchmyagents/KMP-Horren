@@ -170,14 +170,17 @@ export interface RelatedAdviceLink {
  */
 export const RELATED_ADVICE: Record<string, RelatedAdviceLink[]> = {
   "luxe-inzethor": [
+    { href: "/advies/hor-draaikiepraam", anchor: "Welke hor past op een draaikiepraam?" },
     { href: "/advies/hor-opmeten", anchor: "Zo meet u uw raam goed op" },
     { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
   ],
   "inzet-plisse-hor": [
+    { href: "/advies/hor-uitzetraam", anchor: "Een hor bij een raam met uitzetijzer" },
     { href: "/advies/hor-opmeten", anchor: "Zo meet u uw raam goed op" },
     { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
   ],
   "voorzet-plisse-hor": [
+    { href: "/advies/hor-uitzetraam", anchor: "Een hor bij een raam met uitzetijzer" },
     { href: "/advies/hor-opmeten", anchor: "Zo meet u uw raam goed op" },
     { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
   ],
@@ -190,10 +193,12 @@ export const RELATED_ADVICE: Record<string, RelatedAdviceLink[]> = {
     { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
   ],
   "plisse-hordeur-enkel": [
+    { href: "/advies/hordeur-dubbele-deuren", anchor: "Twee openslaande deuren? Zo pakt u dat aan" },
     { href: "/advies/hordeur-plaatsen", anchor: "Een hordeur plaatsen: zo doet u het zelf" },
     { href: "/advies/hor-opmeten", anchor: "Zo meet u uw deur goed op" },
   ],
   "plisse-hordeur-dubbel": [
+    { href: "/advies/hordeur-dubbele-deuren", anchor: "Een hordeur voor dubbele openslaande deuren" },
     { href: "/advies/hordeur-plaatsen", anchor: "Een hordeur plaatsen: zo doet u het zelf" },
     { href: "/advies/hor-opmeten", anchor: "Zo meet u uw deur goed op" },
   ],
