@@ -385,4 +385,293 @@ export const ADVIES: AdviesArtikel[] = [
       { label: "Alle horren bekijken", href: "/producten" },
     ],
   },
+  {
+    slug: "hor-draaikiepraam",
+    titel: "Hor voor een draai-kiepraam: welke past er wel",
+    metaTitel: "Hor voor draai-kiepraam: welke past er wel",
+    metaBeschrijving:
+      "Een draai-kiepraam kantelt én draait, dus de hor moet in de raamopening klemmen. Welke inzethor past, tot welke maat en wanneer u hem er even uit haalt.",
+    doelterm: "hor draaikiepraam",
+    samenvatting:
+      "Voor een draai-kiepraam heeft u een hor nodig die binnen in de raamopening klemt en die u er in een paar seconden weer uit haalt. Is de raamopening diep genoeg, dan blijft die hor zitten als u het raam kiept. Draait u het raam helemaal open, dan zwaait het hele raamblad door de opening en moet de hor er even uit. Een inzethor is daarop gemaakt: hij klemt zonder boren of schroeven en is eenvoudig uitneembaar. Een hor die vóór het kozijn gemonteerd zit, kunt u er niet even tussenuit halen.",
+    bijgewerkt: "2026-12-15",
+    secties: [
+      {
+        kop: "Wat een draai-kiepraam anders maakt",
+        alineas: [
+          "Een draai-kiepraam heeft één raamboompje met drie standen. Omlaag is het raam dicht. Horizontaal draait het hele raam als een deur de kamer in. Rechtop kantelt alleen de bovenkant naar binnen, terwijl de onderkant als scharnierpunt in het kozijn blijft staan.",
+          "U komt ook de schrijfwijze draaikiepraam zonder streepje tegen. Dat is hetzelfde raam.",
+          "Die twee open standen vragen heel verschillende dingen van een hor. Bij het kantelen komt alleen de bovenkant van het raamblad een stuk naar binnen en blijft de rest van de opening vrij. Bij het draaien gaat het hele raamblad door de opening heen, de kamer in.",
+          "Daar zit het antwoord al in. Een hor die in de opening klemt, kan blijven zitten als u kiept, op voorwaarde dat de opening dieper is dan de afstand die de bovenkant van het raamblad naar binnen aflegt. In een ondiep kunststof kozijn is die ruimte er niet altijd. Bij helemaal opendraaien moet de hor er hoe dan ook even uit. Dat is bij dit raamtype de normale gang van zaken, geen gebrek.",
+        ],
+      },
+      {
+        kop: "In het kozijn of op het kozijn",
+        alineas: [
+          "Er zijn twee plekken waar een hor kan zitten: binnen in de raamopening of ervoor. Een inzethor valt in de opening. Een voorzethor wordt aan de kamerzijde op het kozijn gemonteerd.",
+          "Bij een draai-kiepraam is een inzethor de eerste keuze. Die zit vlak in het kozijn en laat het raam gewoon zijn werk doen. Blijft er in de opening te weinig diepte over voor een inzethor, dan komt de voorzet plissé hor in beeld. Daarvoor heeft u de buitenmaat nodig: de maat over het kozijn heen, niet de dagmaat.",
+          "Buiten aan het kozijn is geen optie. Daar kunt u er zelf niet bij, niet om hem schoon te maken en niet om hem weg te halen. Op een verdieping helemaal niet.",
+        ],
+      },
+      {
+        kop: "De hor die hier in past",
+        alineas: [
+          "Een inzethor valt binnen in de raamopening en klemt zichzelf vast tussen de twee zijkanten van het kozijn. Die zijkanten heten samen de dagkant: het stuk kozijn dat u ziet als u van opzij in de opening kijkt.",
+          "Onze Luxe Inzethor klemt vast zonder boren of schroeven en is eenvoudig uitneembaar. Dat laatste is bij dit raamtype geen bijzaak. U haalt hem eruit als u het raam helemaal opendraait of als de ruit gezeemd moet worden. Daarna zet u hem net zo snel weer terug. Wij maken hem van 300 tot 1500 millimeter breed, bij een hoogte van 300 tot 2000 millimeter.",
+          "Is uw raam breder of hoger dan dat, dan komt u uit bij de Inzet Plissé Hor. Die zit op dezelfde plek in het kozijn, klemt net zo vast zonder boren of schroeven en is net zo eenvoudig uitneembaar, maar heeft een geplisseerd doek dat u opzij schuift. Wij maken deze hor van 300 tot 1800 millimeter breed, bij een hoogte van 300 tot 2400 millimeter.",
+          "Bij dit model schuift u het doek opzij. Daarmee komt u bij het raamboompje en kunt u het raam kiepen, opnieuw als de diepte dat toelaat. Helemaal opendraaien gaat er niet mee, want de rails boven en onder blijven in de opening staan en daar zwaait het raamblad doorheen. Zet u dit raam regelmatig helemaal open, houd er dan rekening mee dat dit model daar niet op gemaakt is.",
+          "Blijft er in de dagkant te weinig diepte over voor een inzethor, stuur ons dan een foto van het geopende raam met uw maten erbij. Wat er in zo'n kozijn nog kan, verschilt per situatie. Daar zeggen wij liever iets over nadat wij het gezien hebben.",
+        ],
+      },
+      {
+        kop: "Controleer eerst de inbouwdiepte",
+        alineas: [
+          "Een inzethor heeft diepte nodig in de dagkant. Vijf dingen bepalen hoeveel daarvan overblijft.",
+        ],
+        lijst: [
+          "Het raamblad zelf. Dat komt in de kiepstand de kamer in en heeft die ruimte dus als eerste nodig.",
+          "Het raamboompje. Dat zit op het raamblad en steekt de kamer in, dus de hor moet erlangs kunnen zonder ertegenaan te komen.",
+          "Het beslag dat het raam in de kiepstand houdt. Dat zit bovenin en neemt daar een deel van de opening in.",
+          "Een rolluikkast. Een inbouwkast neemt bovenin hoogte weg, dus meet de hoogte tot de onderkant van de kast.",
+          "Gordijnen of een vitragerail aan de binnenzijde. De hor past daar meestal wel achter, maar u moet er nog bij kunnen om hem uit te nemen.",
+        ],
+      },
+      {
+        kop: "Opmeten en bestellen",
+        alineas: [
+          "Voor een inzethor geeft u de dagmaat door: de vrije opening van kozijn tot kozijn, in millimeters. Meet de breedte boven, in het midden en onderin. Doe daarna hetzelfde met de hoogte, dus links, in het midden en rechts.",
+          "Geef de kleinste breedte en de kleinste hoogte door, want die bepalen of de hor er nog in past. Verschillen uw maten onderling meer dan een paar millimeter, zet dat er dan bij. Trek er zelf niets vanaf. De benodigde speling verwerken wij in de productie.",
+          "Bij het bestellen kiest u ook de profieldiepte. Daar komt de diepte die u net gemeten heeft terug. Het standaardprofiel is 19 millimeter diep en houdt 16 millimeter vrij. Dat volstaat in een kozijn zonder obstakels. Zit er een ventilatierooster of een lekdorpel in de weg, dan gaat u naar een dieper profiel, tot 43 millimeter met 40 millimeter vrije ruimte. Weet u het niet zeker, geef dan uw gemeten diepte door, dan kiezen wij het profiel.",
+          "Elke hor maken wij op maat, dus een verkeerd gemeten hor kunnen wij niet terugnemen. Weet u niet zeker of u goed gemeten heeft, laat uw maten dan eerst door ons nakijken. Een foto van het kozijn erbij is genoeg.",
+        ],
+      },
+    ],
+    vragen: [
+      {
+        question: "Welke hor voor draai-kiepraam?",
+        answer:
+          "Een inzethor, dus een hor die binnen in de raamopening zit. Bij ons is dat de Luxe Inzethor, tot 1500 millimeter breed bij 2000 millimeter hoog. Boven die maat gaat u naar de Inzet Plissé Hor, tot 1800 bij 2400 millimeter. Bij allebei geldt dat u het raam kunt blijven kiepen zolang er genoeg diepte in de dagkant zit. Wilt u het raam ook helemaal kunnen opendraaien, kies dan de Luxe Inzethor: die neemt u er in een paar seconden uit.",
+      },
+      {
+        question: "Kan ik zelf een hor voor mijn draai-kiepraam maken?",
+        answer:
+          "Dat kan. In de bouwmarkt liggen aluminium profielsets met een rol gaas en een rubberen keder om dat gaas mee vast te zetten. U zaagt het profiel zelf op maat. Het staat of valt met zuiver zagen onder 45 graden en met een frame dat in één vlak blijft. Zaagt u één hoek niet strak, dan sluit het gaas daar niet aan en komen de muggen precies daar binnen.",
+      },
+      {
+        question: "Waarom is een hor zo duur?",
+        answer:
+          "Een rol gaas uit de bouwmarkt is een stuk goedkoper en dat klopt ook: dat is gaas op een rol. Wat u bij ons betaalt, zit in het profiel dat per raam op maat wordt gezaagd. Daarnaast betaalt u voor het maatwerk uit onze eigen Nederlandse fabriek en voor de klemmen en hoeken die het frame strak in het kozijn houden. Voor een schuurraam is die rol gaas een prima keuze. Voor een slaapkamerraam dat de hele zomer openstaat merkt u het verschil elke nacht.",
+      },
+      {
+        question: "Welke hor is geschikt voor een raam dat naar buiten draait?",
+        answer:
+          "Daar speelt iets anders: bij een naar buiten draaiend raam zit meestal een uitzetijzer in de weg, de stang waarmee u het raam vastzet. U heeft dan een hor nodig die u opzij kunt schuiven om bij die stang te komen. In ons stuk over horren voor een raam met uitzetijzer staat hoe dat werkt.",
+      },
+    ],
+    verwant: [
+      { label: "Luxe Inzethor bekijken", href: "/producten/luxe-inzethor" },
+      {
+        label: "Inzet Plissé Hor bekijken",
+        href: "/producten/inzet-plisse-hor",
+      },
+      { label: "Hor opmeten", href: "/advies/hor-opmeten" },
+      {
+        label: "Hor voor een raam met uitzetijzer",
+        href: "/advies/hor-uitzetraam",
+      },
+    ],
+  },
+  {
+    slug: "hor-uitzetraam",
+    titel: "Hor voor een raam met uitzetijzer",
+    metaTitel: "Hor voor raam met uitzetijzer",
+    metaBeschrijving:
+      "Bij een naar buiten draaiend raam zit de stang van het uitzetijzer in de weg. Welke hor u dan kiest en hoe u ziet of een inzet- of voorzethor past.",
+    doelterm: "hor voor raam met uitzetijzer",
+    samenvatting:
+      "Bij een raam dat naar buiten draait moet u bij het uitzetijzer kunnen, de stang waarmee u het raam openzet en vastklikt. Een hor die de hele opening afdekt zit daar precies voor. De oplossing is een plissé hor waarvan u het doek opzij schuift: in het kozijn als er diepte genoeg is, anders op het kozijn. Een hor met een uitsparing rond het beslag kan ook, maar die laat op die plek muggen door.",
+    bijgewerkt: "2026-12-15",
+    secties: [
+      {
+        kop: "Eerst vaststellen wat voor raam u heeft",
+        alineas: [
+          "Zet het raam open en kijk welke kant het op gaat. Gaat het van u af, dan heeft u een naar buiten draaiend raam. Komt het de kamer in, dan is het een draaiend of een draai-kiepraam en gelden andere regels.",
+          "Kijk daarna waar het beslag zit. Het uitzetijzer is de metalen stang tussen kozijn en raam waarmee u het raam in een stand vastzet. Zit die stang onderin of opzij aan de kamerzijde, dan komt een hor er precies overheen te staan.",
+          "Let ook op hoe u het raam bedient. Bij het ene raam klikt u de stang over een pen. Bij het andere draait u aan een zwengel. Die handeling moet u met de hor erin kunnen blijven doen.",
+        ],
+      },
+      {
+        kop: "Waarom het uitzetijzer het probleem is",
+        alineas: [
+          "Bij dit raamtype zit de hor aan de kamerzijde, want aan de buitenkant kunt u er niet bij om hem schoon te maken of weg te halen. Precies daar zit ook het uitzetijzer.",
+          "Zet u er een hor in die de hele opening afdekt, dan zit die tussen u en de stang in. Het raam openzetten kan dan alleen nog door eerst de hor weg te halen. Dat doet u één keer. Daarna blijft het raam dicht.",
+        ],
+      },
+      {
+        kop: "Een plissé hor die u opzij schuift",
+        alineas: [
+          "Bij een plissé hor zit het doek in vouwen, zoals bij een harmonica. U schuift het naar één kant en dan staat de opening vrij. Zo komt u bij het uitzetijzer, zet u het raam in de stand die u wilt en schuift u het doek daarna weer dicht.",
+          "De Inzet Plissé Hor zit in het kozijn zelf. Omdat het doek naar de zijkant gaat, blijft de stang bereikbaar zonder dat de hor uit het kozijn hoeft. Wij maken hem van 300 tot 1800 millimeter breed, bij een hoogte van 300 tot 2400 millimeter.",
+        ],
+      },
+      {
+        kop: "Een uitsparing rond het beslag",
+        alineas: [
+          "De tweede route is het gaas uitsparen op de plek van de stang. U houdt dan een hor met een vast frame waar een hoek uit is gesneden, zodat het beslag erdoorheen steekt.",
+          "Daar zit één nadeel aan: een uitsparing is een opening in het gaas. Muggen gaan daar gewoon doorheen. Hoe strak het sluit, hangt helemaal af van de vorm van het beslag.",
+          "Dit kunt u niet in de webshop aanvinken. Stuur een foto van het geopende raam mee bij uw aanvraag, dan laten wij weten wat in uw geval verstandiger is: een uitsparing of een hor die opzij schuift.",
+        ],
+      },
+      {
+        kop: "Inzet of voorzet: hoe u kiest",
+        alineas: [
+          "Een inzethor valt in de opening. Een voorzethor komt ervoor op het kozijn. Bij een raam met uitzetijzer bepaalt de inbouwdiepte welke van de twee kan.",
+          "Die diepte meet u van de kamerzijde van het kozijn tot het gesloten raamblad. Neemt het beslag daar het grootste deel van in, dan blijft er voor een inzethor te weinig over.",
+          "Blijft er wel ruimte over, dan bepaalt die maat welk profiel u kiest. Het standaardprofiel is 19 millimeter diep en houdt 16 millimeter vrij, genoeg voor een kozijn zonder obstakels. Zit er een ventilatierooster of een lekdorpel in de weg, dan gaat u naar een dieper profiel, tot 43 millimeter met 40 millimeter vrije ruimte. Weet u het niet zeker, geef dan uw gemeten diepte door.",
+          "De Voorzet Plissé Hor is voor die situatie gemaakt. Hij heeft hetzelfde geplisseerde doek, maar wordt op het kozijn gemonteerd in plaats van erin. De opening zelf blijft daardoor helemaal vrij voor het beslag. Houd er wel rekening mee dat zo'n hor op het kozijn wordt bevestigd, dus daar komen bevestigingsgaatjes in.",
+          "Voor een voorzethor geeft u de buitenmaat van het kozijn door en niet de dagmaat. Wij maken deze uitvoering van 300 tot 1500 millimeter breed, bij een hoogte van 300 tot 2000 millimeter. Valt uw raam daarbuiten, geef uw maten dan aan ons door voordat u iets bestelt.",
+        ],
+      },
+      {
+        kop: "Wat u aan ons doorgeeft",
+        lijst: [
+          "Hoe het raam opengaat: naar buiten draaiend, naar binnen draaiend of kantelend.",
+          "Waar de stang van het uitzetijzer zit, dus onderin of opzij.",
+          "De inbouwdiepte, gemeten van de kamerzijde van het kozijn tot het gesloten raamblad.",
+          "De dagmaat en de buitenmaat allebei, als u twijfelt welke van de twee wij nodig hebben.",
+          "Een foto van het raam in open stand. Daar zien wij in één blik aan welk beslag erin zit.",
+        ],
+      },
+    ],
+    vragen: [
+      {
+        question: "Kan ik het raam nog gewoon openzetten met een hor erin?",
+        answer:
+          "Bij een plissé hor wel. U schuift het doek opzij, zet het raam in de stand die u wilt en schuift het doek terug. Bij een hor die de hele opening afdekt niet: die moet er dan eerst uit.",
+      },
+      {
+        question: "Hoe weet ik of er genoeg inbouwdiepte is voor een inzethor?",
+        answer:
+          "Meet van de kamerzijde van het kozijn tot het gesloten raamblad en kijk hoeveel van die diepte het beslag al inneemt. Wat overblijft bepaalt het profiel: 19 millimeter voor een kozijn zonder obstakels, dieper als er een ventilatierooster of een lekdorpel zit, tot 43 millimeter. Blijft er minder over dan het ondiepste profiel nodig heeft, dan komt de hor op het kozijn in plaats van erin.",
+      },
+      {
+        question: "Beschadigt het uitzetijzer de hor?",
+        answer:
+          "Niet als de hor zo gekozen is dat de stang er niet tegenaan komt. Schuurt het beslag toch langs het doek, schuif het doek dan opzij voordat u het raam bedient en laat het ons weten. Een beschadigd doek kunt u bij ons los nabestellen, dus het hele systeem hoeft er niet aan.",
+      },
+      {
+        question: "Kan ik de hor er in de winter uit halen?",
+        answer:
+          "Bij een plissé hor hoeft dat niet. Die blijft het hele jaar in of op het kozijn zitten en in de winter schuift u het doek helemaal opzij. U heeft dan vrij zicht en bedient het raam zoals u gewend bent. Een voorzethor zit op het kozijn bevestigd, dus die haalt u er sowieso niet even af.",
+      },
+    ],
+    verwant: [
+      {
+        label: "Inzet Plissé Hor bekijken",
+        href: "/producten/inzet-plisse-hor",
+      },
+      {
+        label: "Voorzet Plissé Hor bekijken",
+        href: "/producten/voorzet-plisse-hor",
+      },
+      { label: "Hor opmeten", href: "/advies/hor-opmeten" },
+    ],
+  },
+  {
+    slug: "hordeur-dubbele-deuren",
+    titel: "Hordeur voor dubbele openslaande deuren",
+    metaTitel: "Hordeur voor dubbele deuren",
+    metaBeschrijving:
+      "Twee openslaande deuren vragen om een hor die in het midden sluit. Zo meet u de hele opening op en zo voorkomt u de fout die het vaakst gemaakt wordt.",
+    doelterm: "dubbele hordeur",
+    samenvatting:
+      "Bij twee openslaande deuren of een brede tuindeur kiest u een hordeur die in het midden sluit. Twee plissédelen komen dan vanuit de zijkanten naar elkaar toe, zodat u beide deuren kunt blijven gebruiken en in het midden naar buiten loopt. Meet daarvoor de hele opening op en niet één deur: een dubbel stel is samen meestal breder dan de maximale maat van een enkele hordeur. Die ene maat is wat wij bij dubbele deuren het vaakst mis zien gaan.",
+    bijgewerkt: "2026-12-15",
+    secties: [
+      {
+        kop: "Waarom één schuivend deel hier tekortschiet",
+        alineas: [
+          "Een enkele plissé hordeur schuift vanaf één kant dicht. Bij één deur werkt dat prettig: u trekt het doek in één beweging open en aan de zijkant blijft maar een smal pakket over.",
+          "Een enkele uitvoering maken wij tot 1200 millimeter breed. Twee openslaande deuren halen samen al gauw 1800 tot 2000 millimeter, dus daar valt één schuivend deel af.",
+          "Een dubbele uitvoering deelt die breedte in tweeën. Twee plissédelen komen vanuit de zijkanten naar het midden en sluiten daar op elkaar. U loopt er in het midden doorheen, net als bij de deuren zelf.",
+        ],
+      },
+      {
+        kop: "Zo meet u de doorgang op",
+        stappen: [
+          "Zet beide deuren open, zodat de hele doorgang vrij voor u ligt.",
+          "Meet op ongeveer een meter hoogte de breedte over het hele kozijn, dus van de buitenzijde links tot de buitenzijde rechts. Een hordeur komt vóór het kozijn te staan, dus die buitenmaat hebben wij nodig.",
+          "Meet dezelfde maat op twee andere hoogtes, bovenin en onderin. Zo'n brede opening is bijna nooit overal even breed.",
+          "Meet de hoogte links, in het midden en rechts, vanaf de vloer waar de hordeur op komt te staan.",
+          "Noteer alles in millimeters en geef de kleinste breedte en de kleinste hoogte aan ons door. Verschillen de maten onderling meer dan een paar millimeter, meld dat er dan bij. Omdat elke hordeur op maat wordt gemaakt, kunnen wij een verkeerd gemeten hordeur niet terugnemen.",
+          "Weet u niet zeker waar het kozijn ophoudt, meet dan ook de vrije opening en geef beide maten door.",
+        ],
+      },
+      {
+        kop: "Waar het misgaat",
+        lijst: [
+          "De maat van één deur doorgeven. Bij twee deuren van 900 millimeter is de doorgang geen 900 millimeter maar ruim 1800.",
+          "Binnen in de opening meten terwijl de hordeur voor het kozijn komt te staan. De hordeur wordt dan te smal en sluit aan weerszijden niet op het kozijn aan.",
+          "De vloer vergeten. Meet de hoogte vanaf de vloer die er straks ligt en niet vanaf de vloer die er nu ligt. In het stuk over een hordeur plaatsen staat waar dat misgaat.",
+          "Vergeten dat de deuren zelf ook ergens heen moeten. Draaien uw deuren naar binnen, dan zwaaien ze tegen de hordeur aan. Dat lost u niet op door het doek opzij te schuiven, want de rails blijven in de doorgang staan. Leg die situatie eerst aan ons voor.",
+        ],
+      },
+      {
+        kop: "Hoe de twee delen in het midden sluiten",
+        alineas: [
+          "De twee plissédelen komen in het midden samen en worden daar magnetisch vastgehouden. U duwt ze met één hand tegen elkaar en ze blijven dicht.",
+          "Om naar buiten te lopen schuift u een van de twee delen opzij. Het maakt niet uit welke, want de twee helften zijn gelijk opgebouwd.",
+        ],
+      },
+      {
+        kop: "Wanneer een enkele hordeur genoeg is",
+        alineas: [
+          "Heeft u één deur die binnen die 1200 millimeter valt, dan kunt u met een enkele uitvoering toe. De Plissé Hordeur (Enkel) schuift vanaf één kant dicht en blijft op elke stand staan. Wij maken hem van 600 tot 1200 millimeter breed, bij een hoogte van 1800 tot 2600 millimeter. Hij heeft een lage ondergeleider, dus er ligt geen hoge rand in de doorgang waar u met een kinderwagen overheen moet.",
+          "Heeft u een dubbel stel deuren, meet dan altijd eerst de hele opening op, ook als u de tweede deur in de praktijk dicht laat. Zo'n stel gaat vrijwel altijd over die grens heen, dus een enkele uitvoering valt dan af.",
+          "Twijfelt u tussen de twee, geef dan uw maten door en vertel erbij hoe u de deuren gebruikt.",
+        ],
+      },
+      {
+        kop: "Plaatsen en laten opmeten",
+        alineas: [
+          "Een dubbele hordeur plaatsen duurt langer dan een enkele, omdat de twee helften in het midden precies op elkaar moeten uitkomen. Een kozijn dat uit het lood staat, laat daar een kier open. In het stuk over een hordeur plaatsen staat hoe u het kozijn uitlijnt.",
+          "Meet u liever niet zelf, dan kunt u onze inmeetservice aanvragen. Wij komen dan langs en meten zelf op, dus de maatvoering ligt bij ons.",
+          "Woont u verder weg, dan meet u zelf op. Stuur uw maten met een foto van de geopende deuren naar ons toe, dan controleren wij ze voordat de hordeur in productie gaat.",
+        ],
+      },
+    ],
+    vragen: [
+      {
+        question: "Kan ik mijn tuindeuren nog allebei gebruiken?",
+        answer:
+          "Ja. Daarvoor kiest u juist twee delen. U schuift het doek vanuit het midden naar de kant die u nodig heeft en opent de deur erachter gewoon.",
+      },
+      {
+        question: "Hoe breed kan een dubbele hordeur zijn?",
+        answer:
+          "Van 1200 tot 2400 millimeter breed, bij een hoogte van 1800 tot 2600 millimeter. Valt uw doorgang buiten die maten, vraag ons dan eerst wat er mogelijk is.",
+      },
+      {
+        question: "Moet ik de breedte van één deur of van de hele opening opgeven?",
+        answer:
+          "Van de hele opening, gemeten over het kozijn heen. De hordeur komt vóór het kozijn te staan en moet de volledige doorgang dekken. Meet daarom met beide deuren open, van de buitenzijde links tot de buitenzijde rechts.",
+      },
+      {
+        question: "Mijn deuren draaien naar binnen, kan dat?",
+        answer:
+          "Niet zonder meer, want de deuren komen bij het openen tegen de hordeur aan. Het doek opzij schuiven helpt daar niet, omdat de rails in de doorgang blijven staan. Stuur ons een foto van de geopende deuren, dan laten wij u weten wat er in uw situatie mogelijk is.",
+      },
+    ],
+    verwant: [
+      {
+        label: "Plissé Hordeur (Dubbel) bekijken",
+        href: "/producten/plisse-hordeur-dubbel",
+      },
+      {
+        label: "Plissé Hordeur (Enkel) bekijken",
+        href: "/producten/plisse-hordeur-enkel",
+      },
+      { label: "Hordeur plaatsen", href: "/advies/hordeur-plaatsen" },
+    ],
+  },
 ];

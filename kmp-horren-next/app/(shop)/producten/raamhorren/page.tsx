@@ -391,6 +391,20 @@ export default async function RaamhorrenPage() {
           </h2>
           <div className="flex flex-col gap-3">
             <Link
+              href="/advies/hor-draaikiepraam"
+              className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
+            >
+              Welke hor past op een draaikiepraam?
+              <ChevronRight size={16} />
+            </Link>
+            <Link
+              href="/advies/hor-uitzetraam"
+              className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
+            >
+              Een hor bij een raam met uitzetijzer
+              <ChevronRight size={16} />
+            </Link>
+            <Link
               href="/advies/hor-opmeten"
               className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
             >
