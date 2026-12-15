@@ -383,6 +383,37 @@ export default async function RaamhorrenPage() {
           </div>
         </section>
 
+        {/* Advice links. The advice cluster was reachable only from /advies and
+            from the other advice articles, so no category page pointed into it. */}
+        <section>
+          <h2 className="text-2xl font-black text-kmp-blue uppercase tracking-tight mb-4">
+            Praktisch advies
+          </h2>
+          <div className="flex flex-col gap-3">
+            <Link
+              href="/advies/hor-opmeten"
+              className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
+            >
+              Zo meet u uw raam goed op
+              <ChevronRight size={16} />
+            </Link>
+            <Link
+              href="/advies/horgaas-kiezen"
+              className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
+            >
+              Welk horgaas past bij u?
+              <ChevronRight size={16} />
+            </Link>
+            <Link
+              href="/advies/hor-schoonmaken"
+              className="inline-flex items-center gap-1 text-kmp-blue font-semibold hover:underline"
+            >
+              Een hor schoonmaken zonder het gaas te beschadigen
+              <ChevronRight size={16} />
+            </Link>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="bg-kmp-blue text-white rounded-2xl p-12 text-center">
           <h2 className="text-3xl md:text-4xl font-black uppercase tracking-tight mb-4">

@@ -8,7 +8,7 @@ import { ProductConfigurator } from "@/components/configurator";
 import { ProductSchema, ProductDetailBreadcrumb } from "@/components/seo";
 import { ProductImageGallery } from "@/components/products";
 import { Product } from "@/types";
-import { getProductSeo, getRelatedProducts } from "@/lib/seo-products";
+import { getProductSeo, getRelatedProducts, getRelatedAdvice } from "@/lib/seo-products";
 import { BASE_URL } from "@/lib/seo-config";
 
 // Revalidate every 60 seconds so admin product updates (e.g. min_price) are reflected
@@ -175,6 +175,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     ? "Bekijk alle verduisterende horren op maat"
     : `Bekijk alle ${product.type === "WINDOW" ? "raamhorren" : "hordeuren"} op maat`;
   const relatedProducts = getRelatedProducts(product.slug);
+  const relatedAdvice = getRelatedAdvice(product.slug);
 
   return (
     <div className="bg-slate-50 min-h-screen pb-20">
@@ -339,6 +340,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
               {categoryLinkAnchor}
               <ChevronRight size={16} className="ml-1" />
             </Link>
+            {relatedAdvice.map((advice) => (
+              <Link
+                key={advice.href}
+                href={advice.href}
+                className="inline-flex items-center text-kmp-blue font-semibold hover:underline"
+              >
+                {advice.anchor}
+                <ChevronRight size={16} className="ml-1" />
+              </Link>
+            ))}
           </div>
         </div>
       </section>

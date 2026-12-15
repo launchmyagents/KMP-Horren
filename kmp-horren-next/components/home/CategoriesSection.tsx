@@ -111,6 +111,19 @@ export function CategoriesSection() {
             </motion.div>
           ))}
         </div>
+
+        {/* The comparison page answers "which hor fits my window", the biggest
+            question in the search data, but nothing on the homepage pointed at
+            it: every link it had came from a product or category page. */}
+        <div className="mt-10 text-center">
+          <Link
+            href="/vergelijk"
+            className="inline-flex items-center text-kmp-blue font-bold uppercase tracking-wide text-sm hover:underline"
+          >
+            Niet zeker welke hor u nodig heeft? Vergelijk alle horren
+            <ArrowRight size={18} className="ml-2" />
+          </Link>
+        </div>
       </div>
     </section>
   );

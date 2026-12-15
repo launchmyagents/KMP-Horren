@@ -152,3 +152,53 @@ export const RELATED_PRODUCTS: Record<string, RelatedProductLink[]> = {
 export function getRelatedProducts(slug: string): RelatedProductLink[] {
   return RELATED_PRODUCTS[slug] ?? [];
 }
+
+export interface RelatedAdviceLink {
+  /** Path of the advice article to link to. */
+  href: string;
+  /** Full anchor text shown on the linking page. */
+  anchor: string;
+}
+
+/**
+ * Advice articles worth linking from a product page.
+ *
+ * The advice cluster used to be reachable only from /advies and from the other
+ * advice articles, so not one product or category page pointed into it. Two of
+ * the five articles had never been crawled as a result. These links connect the
+ * cluster to the pages Google actually visits.
+ */
+export const RELATED_ADVICE: Record<string, RelatedAdviceLink[]> = {
+  "luxe-inzethor": [
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw raam goed op" },
+    { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
+  ],
+  "inzet-plisse-hor": [
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw raam goed op" },
+    { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
+  ],
+  "voorzet-plisse-hor": [
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw raam goed op" },
+    { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
+  ],
+  "plisse-hor-dakraam": [
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw dakraam goed op" },
+    { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
+  ],
+  "duo-plisse-hor-verduisterend": [
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw dakraam goed op" },
+    { href: "/advies/horgaas-kiezen", anchor: "Welk horgaas past bij u?" },
+  ],
+  "plisse-hordeur-enkel": [
+    { href: "/advies/hordeur-plaatsen", anchor: "Een hordeur plaatsen: zo doet u het zelf" },
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw deur goed op" },
+  ],
+  "plisse-hordeur-dubbel": [
+    { href: "/advies/hordeur-plaatsen", anchor: "Een hordeur plaatsen: zo doet u het zelf" },
+    { href: "/advies/hor-opmeten", anchor: "Zo meet u uw deur goed op" },
+  ],
+};
+
+export function getRelatedAdvice(slug: string): RelatedAdviceLink[] {
+  return RELATED_ADVICE[slug] ?? [];
+}
