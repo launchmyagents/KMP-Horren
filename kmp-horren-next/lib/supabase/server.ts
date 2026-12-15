@@ -33,6 +33,11 @@ export function createAdminClient() {
       in: () => mockQueryBuilder,
       order: () => mockQueryBuilder,
       single: () => mockQueryBuilder,
+      // maybeSingle used to be missing here, so getProductBySlug threw a
+      // TypeError on every build without Supabase env vars instead of falling
+      // back cleanly. That is the "build-time Supabase error" the shop layout
+      // used to work around with force-dynamic.
+      maybeSingle: () => mockQueryBuilder,
       limit: () => mockQueryBuilder,
       range: () => mockQueryBuilder,
       then: (
@@ -77,6 +82,11 @@ export async function createClient() {
       in: () => mockQueryBuilder,
       order: () => mockQueryBuilder,
       single: () => mockQueryBuilder,
+      // maybeSingle used to be missing here, so getProductBySlug threw a
+      // TypeError on every build without Supabase env vars instead of falling
+      // back cleanly. That is the "build-time Supabase error" the shop layout
+      // used to work around with force-dynamic.
+      maybeSingle: () => mockQueryBuilder,
       limit: () => mockQueryBuilder,
       range: () => mockQueryBuilder,
       then: (resolve: (value: { data: null; error: null }) => void) => {
